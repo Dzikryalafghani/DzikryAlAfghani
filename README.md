@@ -42,7 +42,7 @@ I'm currently learning programming, building projects, and improving my problem-
 
 ---
 
-### 📌 Featured Projects
+### Featured Projects
 
 | Project | Description | Status |
 |---|---|---|
@@ -52,7 +52,7 @@ I'm currently learning programming, building projects, and improving my problem-
 
 ---
 
-### 📊 GitHub Stats
+### GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Dzikryalafghani&show_icons=true&theme=tokyonight&hide_border=true" height="180" alt="GitHub Stats"/>
@@ -64,7 +64,7 @@ I'm currently learning programming, building projects, and improving my problem-
 
 ---
 
-### 📫 Let's Connect!
+### Let's Connect!
 
 - TikTok: [@dzikry.codes](https://tiktok.com/@dzikry.codes)
 - Instagram: [@dzikry.codes](https://instagram.com/dzikry.codes)

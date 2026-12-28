@@ -26,12 +26,6 @@ Mulai belajar dari HP pakai Acode, Sololearn, dan YouTube — sekarang lagi ngem
 
 ---
 
-### 📚 Produk Digital Gue
-Gue juga jual eBook produktivitas buat pelajar yang pengen berkembang:
-➡️ [365 Hari Upgrade Diri - Revisi Edition](https://lynk.id/ghanzyy)
-
----
-
 ### 📈 GitHub Stats
 
 <p align="center">

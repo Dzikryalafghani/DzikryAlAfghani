@@ -56,6 +56,9 @@ I'm currently learning programming, building projects, and improving my problem-
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Dzikryalafghani&show_icons=true&theme=tokyonight&hide_border=true" height="180" alt="GitHub Stats"/>
+</p>
+
+<p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dzikryalafghani&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top Languages"/>
 </p>
 

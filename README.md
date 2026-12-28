@@ -14,10 +14,10 @@ I'm currently learning programming, building projects, and improving my problem-
 
 ### What I'm Working On
 
-- 🛠️ Developing a school **Helpdesk Sarpras** application.
-- 📚 Exploring software development through personal and school projects.
-- 🦀 Learning **Rust** and strengthening programming fundamentals.
-- 🌱 Improving my skills in web development and database management.
+- Developing a school **Helpdesk Sarpras** application.
+- Exploring software development through personal and school projects.
+- Learning **Rust** and strengthening programming fundamentals.
+- Improving my skills in web development and database management.
 
 ---
 

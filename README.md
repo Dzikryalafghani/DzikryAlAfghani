@@ -2,7 +2,7 @@
 
 ---
 
-### 👋 Hey, I'm Dzikry!
+### Hey, I'm Dzikry!
 
 I'm a Software Development student at **SMK Negeri 1 Depok**, majoring in **PPLG (Software and Game Development)**.
 
@@ -12,7 +12,7 @@ I'm currently learning programming, building projects, and improving my problem-
 
 ---
 
-### 🚀 What I'm Working On
+### What I'm Working On
 
 - 🛠️ Developing a school **Helpdesk Sarpras** application.
 - 📚 Exploring software development through personal and school projects.
@@ -21,7 +21,7 @@ I'm currently learning programming, building projects, and improving my problem-
 
 ---
 
-### 💻 Tech Stack & Tools
+### Tech Stack & Tools
 
 **Currently Learning**
 
